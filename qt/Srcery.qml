@@ -32,4 +32,5 @@ QtObject {
   readonly property color darkBlue: "#1E5181"
   readonly property color darkYellow: "#433519"
   readonly property color dimGreen: "#2E5C2E"
+  readonly property color dimRed: "#AF0000"
 }
